@@ -1,24 +1,5 @@
 {
-  "scraped_at": "2026-11-28T18:34:55.195Z",
-  "total_detailed_zones": 2,
-  "zones": [
-    {
-      "name": "El Omrane Supérieur",
-      "gridVotes": 1,
-      "lightVotes": 0,
-      "lastUpdate": "43 min",
-      "status": "power-off",
-      "statusLabel": "Coupé",
-      "rawClasses": "zone s-off"
-    },
-    {
-      "name": "El Mourouj 3",
-      "gridVotes": 0,
-      "lightVotes": 1,
-      "lastUpdate": "26 min",
-      "status": "power-on",
-      "statusLabel": "Ça marche",
-      "rawClasses": "zone s-on"
-    }
-  ]
+  "scraped_at": "2026-11-28T23:59:00.671Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
