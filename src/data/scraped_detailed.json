@@ -1,5 +1,15 @@
 {
-  "scraped_at": "2026-11-28T23:59:00.671Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-11-29T07:04:51.009Z",
+  "total_detailed_zones": 1,
+  "zones": [
+    {
+      "name": "Sakiet Ezzit",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "2 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    }
+  ]
 }
