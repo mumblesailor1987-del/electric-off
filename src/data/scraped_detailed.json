@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-11-29T07:04:51.009Z",
+  "scraped_at": "2026-11-29T16:11:22.428Z",
   "total_detailed_zones": 1,
   "zones": [
     {
-      "name": "Sakiet Ezzit",
+      "name": "El Jem",
       "gridVotes": 0,
       "lightVotes": 1,
-      "lastUpdate": "2 min",
+      "lastUpdate": "41 min",
       "status": "power-on",
       "statusLabel": "Ça marche",
       "rawClasses": "zone s-on"

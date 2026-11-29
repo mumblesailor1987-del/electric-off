@@ -1,16 +1,16 @@
 {
-  "scraped_at": "2026-11-29T07:04:50.996Z",
+  "scraped_at": "2026-11-29T16:11:22.427Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
   "total_zones": 1,
   "zones": [
     {
-      "slug": "sfax",
-      "name": "Sfax",
-      "gov": "Sfax",
+      "slug": "mahdia",
+      "name": "Mahdia",
+      "gov": "Mahdia",
       "on_count": 0,
       "off_count": 1,
-      "last_report": "2026-11-29T07:04:50.996Z"
+      "last_report": "2026-11-29T16:11:22.427Z"
     }
   ]
 }
