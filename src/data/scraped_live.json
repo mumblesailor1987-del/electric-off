@@ -1,16 +1,7 @@
 {
-  "scraped_at": "2026-11-29T16:11:22.427Z",
+  "scraped_at": "2026-11-29T22:41:02.422Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 1,
-  "zones": [
-    {
-      "slug": "mahdia",
-      "name": "Mahdia",
-      "gov": "Mahdia",
-      "on_count": 0,
-      "off_count": 1,
-      "last_report": "2026-11-29T16:11:22.427Z"
-    }
-  ]
+  "total_zones": 0,
+  "zones": []
 }

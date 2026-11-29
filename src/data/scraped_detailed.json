@@ -1,15 +1,5 @@
 {
-  "scraped_at": "2026-11-29T16:11:22.428Z",
-  "total_detailed_zones": 1,
-  "zones": [
-    {
-      "name": "El Jem",
-      "gridVotes": 0,
-      "lightVotes": 1,
-      "lastUpdate": "41 min",
-      "status": "power-on",
-      "statusLabel": "Ça marche",
-      "rawClasses": "zone s-on"
-    }
-  ]
+  "scraped_at": "2026-11-29T22:41:02.422Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
