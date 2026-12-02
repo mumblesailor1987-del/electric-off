@@ -1,5 +1,15 @@
 {
-  "scraped_at": "2026-12-01T23:39:08.057Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-02T18:30:18.944Z",
+  "total_detailed_zones": 1,
+  "zones": [
+    {
+      "name": "Borj Louzir",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "20 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    }
+  ]
 }
