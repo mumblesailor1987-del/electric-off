@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-02T18:30:18.944Z",
+  "scraped_at": "2026-12-03T19:54:53.785Z",
   "total_detailed_zones": 1,
   "zones": [
     {
-      "name": "Borj Louzir",
-      "gridVotes": 1,
-      "lightVotes": 0,
-      "lastUpdate": "20 min",
+      "name": "Chotrana 1",
+      "gridVotes": 2,
+      "lightVotes": 1,
+      "lastUpdate": "5 min",
       "status": "power-off",
       "statusLabel": "Coupé",
       "rawClasses": "zone s-off"
