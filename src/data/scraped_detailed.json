@@ -1,12 +1,30 @@
 {
-  "scraped_at": "2026-12-04T10:05:56.162Z",
-  "total_detailed_zones": 1,
+  "scraped_at": "2026-12-04T18:59:37.842Z",
+  "total_detailed_zones": 3,
   "zones": [
     {
-      "name": "Cité Jardin (Sfax)",
+      "name": "Bab El Khadhra",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "59s",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    },
+    {
+      "name": "Ben Arous Ville",
       "gridVotes": 1,
       "lightVotes": 0,
-      "lastUpdate": "42 min",
+      "lastUpdate": "6 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Borj Cédria",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "6 min",
       "status": "power-off",
       "statusLabel": "Coupé",
       "rawClasses": "zone s-off"
