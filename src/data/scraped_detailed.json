@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-03T19:54:53.785Z",
+  "scraped_at": "2026-12-04T10:05:56.162Z",
   "total_detailed_zones": 1,
   "zones": [
     {
-      "name": "Chotrana 1",
-      "gridVotes": 2,
-      "lightVotes": 1,
-      "lastUpdate": "5 min",
+      "name": "Cité Jardin (Sfax)",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "42 min",
       "status": "power-off",
       "statusLabel": "Coupé",
       "rawClasses": "zone s-off"
