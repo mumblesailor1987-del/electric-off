@@ -1,16 +1,7 @@
 {
-  "scraped_at": "2026-12-06T16:58:39.810Z",
+  "scraped_at": "2026-12-06T23:11:08.274Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 1,
-  "zones": [
-    {
-      "slug": "ariana",
-      "name": "Ariana",
-      "gov": "Ariana",
-      "on_count": 0,
-      "off_count": 2,
-      "last_report": "2026-12-06T16:58:39.810Z"
-    }
-  ]
+  "total_zones": 0,
+  "zones": []
 }
