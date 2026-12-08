@@ -1,7 +1,16 @@
 {
-  "scraped_at": "2026-12-08T04:38:58.273Z",
+  "scraped_at": "2026-12-08T15:56:39.222Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 0,
-  "zones": []
+  "total_zones": 1,
+  "zones": [
+    {
+      "slug": "tunis",
+      "name": "Tunis",
+      "gov": "Tunis",
+      "on_count": 0,
+      "off_count": 1,
+      "last_report": "2026-12-08T15:56:39.221Z"
+    }
+  ]
 }
