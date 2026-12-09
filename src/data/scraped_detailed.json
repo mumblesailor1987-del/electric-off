@@ -1,15 +1,5 @@
 {
-  "scraped_at": "2026-12-08T15:56:39.222Z",
-  "total_detailed_zones": 1,
-  "zones": [
-    {
-      "name": "El Ouardia / Kabaria",
-      "gridVotes": 0,
-      "lightVotes": 1,
-      "lastUpdate": "29 min",
-      "status": "power-on",
-      "statusLabel": "Ça marche",
-      "rawClasses": "zone s-on"
-    }
-  ]
+  "scraped_at": "2026-12-09T01:43:27.998Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
