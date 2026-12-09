@@ -1,5 +1,24 @@
 {
-  "scraped_at": "2026-12-09T01:43:27.998Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-09T13:42:47.798Z",
+  "total_detailed_zones": 2,
+  "zones": [
+    {
+      "name": "Carthage Byrsa",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "31 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    },
+    {
+      "name": "Ras Tabia",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "14 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    }
+  ]
 }
