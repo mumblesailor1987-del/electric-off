@@ -1,24 +1,5 @@
 {
-  "scraped_at": "2026-12-12T18:50:35.244Z",
-  "total_detailed_zones": 2,
-  "zones": [
-    {
-      "name": "Borj Touil",
-      "gridVotes": 3,
-      "lightVotes": 0,
-      "lastUpdate": "4 min",
-      "status": "power-off",
-      "statusLabel": "Coupé",
-      "rawClasses": "zone s-off"
-    },
-    {
-      "name": "Cité Chaker",
-      "gridVotes": 1,
-      "lightVotes": 0,
-      "lastUpdate": "51s",
-      "status": "power-off",
-      "statusLabel": "Coupé",
-      "rawClasses": "zone s-off"
-    }
-  ]
+  "scraped_at": "2026-12-13T07:46:55.255Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
