@@ -1,15 +1,5 @@
 {
-  "scraped_at": "2026-12-14T10:48:49.037Z",
-  "total_detailed_zones": 1,
-  "zones": [
-    {
-      "name": "Sidi Fraj",
-      "gridVotes": 0,
-      "lightVotes": 1,
-      "lastUpdate": "16 min",
-      "status": "power-on",
-      "statusLabel": "Ça marche",
-      "rawClasses": "zone s-on"
-    }
-  ]
+  "scraped_at": "2026-12-15T08:02:41.763Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
