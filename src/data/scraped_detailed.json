@@ -1,12 +1,21 @@
 {
-  "scraped_at": "2026-12-16T03:40:02.735Z",
-  "total_detailed_zones": 1,
+  "scraped_at": "2026-12-16T14:53:09.915Z",
+  "total_detailed_zones": 2,
   "zones": [
     {
-      "name": "Ennasr 2",
+      "name": "Cité El Wahat (L'Aouina)",
       "gridVotes": 0,
       "lightVotes": 1,
-      "lastUpdate": "38 min",
+      "lastUpdate": "42s",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    },
+    {
+      "name": "Sidi Hassine / Séjoumi",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "32 min",
       "status": "power-on",
       "statusLabel": "Ça marche",
       "rawClasses": "zone s-on"

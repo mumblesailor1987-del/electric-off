@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-16T03:40:02.734Z",
+  "scraped_at": "2026-12-16T14:53:09.888Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 1,
+  "total_zones": 2,
   "zones": [
     {
       "slug": "ariana",
@@ -10,7 +10,15 @@
       "gov": "Ariana",
       "on_count": 0,
       "off_count": 1,
-      "last_report": "2026-12-16T03:40:02.734Z"
+      "last_report": "2026-12-16T14:53:09.888Z"
+    },
+    {
+      "slug": "tunis",
+      "name": "Tunis",
+      "gov": "Tunis",
+      "on_count": 0,
+      "off_count": 1,
+      "last_report": "2026-12-16T14:53:09.888Z"
     }
   ]
 }
