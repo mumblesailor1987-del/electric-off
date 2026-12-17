@@ -1,5 +1,24 @@
 {
-  "scraped_at": "2026-12-17T08:54:55.303Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-17T15:36:56.905Z",
+  "total_detailed_zones": 2,
+  "zones": [
+    {
+      "name": "L'Aouina",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "16 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    },
+    {
+      "name": "Mornag",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "27 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    }
+  ]
 }
