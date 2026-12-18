@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T15:24:26.055Z",
+  "scraped_at": "2026-12-18T19:56:00.079Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
   "total_zones": 1,
@@ -10,7 +10,7 @@
       "gov": "Ariana",
       "on_count": 0,
       "off_count": 1,
-      "last_report": "2026-12-18T15:24:26.055Z"
+      "last_report": "2026-12-18T19:56:00.079Z"
     }
   ]
 }
