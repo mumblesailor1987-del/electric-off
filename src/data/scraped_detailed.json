@@ -1,5 +1,15 @@
 {
-  "scraped_at": "2026-12-18T08:45:21.100Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-18T15:24:26.055Z",
+  "total_detailed_zones": 1,
+  "zones": [
+    {
+      "name": "Jardins de Carthage (côté ISC / villas)",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "41 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    }
+  ]
 }
