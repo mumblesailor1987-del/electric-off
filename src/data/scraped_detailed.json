@@ -1,12 +1,21 @@
 {
-  "scraped_at": "2026-12-18T19:56:00.079Z",
-  "total_detailed_zones": 1,
+  "scraped_at": "2026-12-18T23:23:01.651Z",
+  "total_detailed_zones": 2,
   "zones": [
     {
-      "name": "Jardins d'El Menzah 1",
+      "name": "El Mourouj 5",
+      "gridVotes": 0,
+      "lightVotes": 3,
+      "lastUpdate": "13 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    },
+    {
+      "name": "El Mourouj 6",
       "gridVotes": 0,
       "lightVotes": 1,
-      "lastUpdate": "11 min",
+      "lastUpdate": "25 min",
       "status": "power-on",
       "statusLabel": "Ça marche",
       "rawClasses": "zone s-on"
