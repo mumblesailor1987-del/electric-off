@@ -1,5 +1,15 @@
 {
-  "scraped_at": "2026-12-19T02:25:29.976Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-19T08:18:51.882Z",
+  "total_detailed_zones": 1,
+  "zones": [
+    {
+      "name": "Sejnane",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "8 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    }
+  ]
 }
