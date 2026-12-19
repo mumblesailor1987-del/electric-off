@@ -1,24 +1,5 @@
 {
-  "scraped_at": "2026-12-18T23:23:01.651Z",
-  "total_detailed_zones": 2,
-  "zones": [
-    {
-      "name": "El Mourouj 5",
-      "gridVotes": 0,
-      "lightVotes": 3,
-      "lastUpdate": "13 min",
-      "status": "power-on",
-      "statusLabel": "Ça marche",
-      "rawClasses": "zone s-on"
-    },
-    {
-      "name": "El Mourouj 6",
-      "gridVotes": 0,
-      "lightVotes": 1,
-      "lastUpdate": "25 min",
-      "status": "power-on",
-      "statusLabel": "Ça marche",
-      "rawClasses": "zone s-on"
-    }
-  ]
+  "scraped_at": "2026-12-19T02:25:29.976Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
