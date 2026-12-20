@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-20T19:38:26.639Z",
+  "scraped_at": "2026-12-20T22:49:54.728Z",
   "total_detailed_zones": 1,
   "zones": [
     {
-      "name": "Mornaguia / Borj El Amri",
+      "name": "El Mida / El Somâa",
       "gridVotes": 0,
       "lightVotes": 1,
-      "lastUpdate": "28 min",
+      "lastUpdate": "7 min",
       "status": "power-on",
       "statusLabel": "Ça marche",
       "rawClasses": "zone s-on"
