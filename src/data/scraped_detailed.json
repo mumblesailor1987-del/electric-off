@@ -1,15 +1,5 @@
 {
-  "scraped_at": "2026-12-20T00:03:13.812Z",
-  "total_detailed_zones": 1,
-  "zones": [
-    {
-      "name": "Cité Ennour Jaâfar",
-      "gridVotes": 0,
-      "lightVotes": 1,
-      "lastUpdate": "32 min",
-      "status": "power-on",
-      "statusLabel": "Ça marche",
-      "rawClasses": "zone s-on"
-    }
-  ]
+  "scraped_at": "2026-12-20T04:48:20.305Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
