@@ -1,48 +1,24 @@
 {
-  "scraped_at": "2026-12-20T10:28:02.162Z",
+  "scraped_at": "2026-12-20T15:46:47.619Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 5,
+  "total_zones": 2,
   "zones": [
-    {
-      "slug": "tunis",
-      "name": "Tunis",
-      "gov": "Tunis",
-      "on_count": 0,
-      "off_count": 1,
-      "last_report": "2026-12-20T10:28:02.161Z"
-    },
     {
       "slug": "ben-arous",
       "name": "Ben arous",
       "gov": "Ben arous",
-      "on_count": 1,
+      "on_count": 3,
       "off_count": 1,
-      "last_report": "2026-12-20T10:28:02.162Z"
+      "last_report": "2026-12-20T15:46:47.618Z"
     },
     {
       "slug": "bizerte",
       "name": "Bizerte",
       "gov": "Bizerte",
-      "on_count": 1,
-      "off_count": 0,
-      "last_report": "2026-12-20T10:28:02.162Z"
-    },
-    {
-      "slug": "nabeul",
-      "name": "Nabeul",
-      "gov": "Nabeul",
-      "on_count": 2,
-      "off_count": 0,
-      "last_report": "2026-12-20T10:28:02.162Z"
-    },
-    {
-      "slug": "sfax",
-      "name": "Sfax",
-      "gov": "Sfax",
-      "on_count": 1,
-      "off_count": 0,
-      "last_report": "2026-12-20T10:28:02.162Z"
+      "on_count": 0,
+      "off_count": 1,
+      "last_report": "2026-12-20T15:46:47.619Z"
     }
   ]
 }
