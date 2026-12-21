@@ -1,16 +1,16 @@
 {
-  "scraped_at": "2026-12-20T22:49:54.728Z",
+  "scraped_at": "2026-12-21T01:37:37.612Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
   "total_zones": 1,
   "zones": [
     {
-      "slug": "nabeul",
-      "name": "Nabeul",
-      "gov": "Nabeul",
-      "on_count": 0,
-      "off_count": 1,
-      "last_report": "2026-12-20T22:49:54.728Z"
+      "slug": "manouba",
+      "name": "Manouba",
+      "gov": "Manouba",
+      "on_count": 2,
+      "off_count": 0,
+      "last_report": "2026-12-21T01:37:37.612Z"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "scraped_at": "2026-12-20T22:49:54.728Z",
+  "scraped_at": "2026-12-21T01:37:37.613Z",
   "total_detailed_zones": 1,
   "zones": [
     {
-      "name": "El Mida / El Somâa",
-      "gridVotes": 0,
-      "lightVotes": 1,
-      "lastUpdate": "7 min",
-      "status": "power-on",
-      "statusLabel": "Ça marche",
-      "rawClasses": "zone s-on"
+      "name": "La Marsa Plage",
+      "gridVotes": 2,
+      "lightVotes": 0,
+      "lastUpdate": "4 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
     }
   ]
 }
