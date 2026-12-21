@@ -1,15 +1,5 @@
 {
-  "scraped_at": "2026-12-21T01:37:37.613Z",
-  "total_detailed_zones": 1,
-  "zones": [
-    {
-      "name": "La Marsa Plage",
-      "gridVotes": 2,
-      "lightVotes": 0,
-      "lastUpdate": "4 min",
-      "status": "power-off",
-      "statusLabel": "Coupé",
-      "rawClasses": "zone s-off"
-    }
-  ]
+  "scraped_at": "2026-12-21T07:53:21.929Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
