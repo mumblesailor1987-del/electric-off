@@ -1,32 +1,40 @@
 {
-  "scraped_at": "2026-12-21T17:27:24.486Z",
+  "scraped_at": "2026-12-21T23:45:15.810Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 3,
+  "total_zones": 4,
   "zones": [
-    {
-      "slug": "ariana",
-      "name": "Ariana",
-      "gov": "Ariana",
-      "on_count": 5,
-      "off_count": 0,
-      "last_report": "2026-12-21T17:27:24.486Z"
-    },
     {
       "slug": "ben-arous",
       "name": "Ben arous",
       "gov": "Ben arous",
-      "on_count": 1,
-      "off_count": 1,
-      "last_report": "2026-12-21T17:27:24.486Z"
+      "on_count": 2,
+      "off_count": 0,
+      "last_report": "2026-12-21T23:45:15.810Z"
     },
     {
-      "slug": "jendouba",
-      "name": "Jendouba",
-      "gov": "Jendouba",
+      "slug": "nabeul",
+      "name": "Nabeul",
+      "gov": "Nabeul",
       "on_count": 1,
-      "off_count": 0,
-      "last_report": "2026-12-21T17:27:24.486Z"
+      "off_count": 1,
+      "last_report": "2026-12-21T23:45:15.810Z"
+    },
+    {
+      "slug": "sfax",
+      "name": "Sfax",
+      "gov": "Sfax",
+      "on_count": 0,
+      "off_count": 1,
+      "last_report": "2026-12-21T23:45:15.810Z"
+    },
+    {
+      "slug": "tataouine",
+      "name": "Tataouine",
+      "gov": "Tataouine",
+      "on_count": 0,
+      "off_count": 1,
+      "last_report": "2026-12-21T23:45:15.810Z"
     }
   ]
 }
