@@ -1,16 +1,16 @@
 {
-  "scraped_at": "2026-12-22T18:27:24.189Z",
+  "scraped_at": "2026-12-22T23:28:10.513Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
   "total_zones": 1,
   "zones": [
     {
-      "slug": "sfax",
-      "name": "Sfax",
-      "gov": "Sfax",
+      "slug": "ben-arous",
+      "name": "Ben arous",
+      "gov": "Ben arous",
       "on_count": 0,
       "off_count": 1,
-      "last_report": "2026-12-22T18:27:24.188Z"
+      "last_report": "2026-12-22T23:28:10.513Z"
     }
   ]
 }

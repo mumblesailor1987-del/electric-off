@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-22T18:27:24.189Z",
+  "scraped_at": "2026-12-22T23:28:10.516Z",
   "total_detailed_zones": 1,
   "zones": [
     {
-      "name": "Sfax Ville",
+      "name": "Mornaguia / Borj El Amri",
       "gridVotes": 0,
       "lightVotes": 1,
-      "lastUpdate": "42 min",
+      "lastUpdate": "26 min",
       "status": "power-on",
       "statusLabel": "Ça marche",
       "rawClasses": "zone s-on"
