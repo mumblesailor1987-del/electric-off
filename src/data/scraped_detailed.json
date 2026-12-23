@@ -1,15 +1,51 @@
 {
-  "scraped_at": "2026-12-23T10:48:30.444Z",
-  "total_detailed_zones": 1,
+  "scraped_at": "2026-12-23T17:38:25.468Z",
+  "total_detailed_zones": 5,
   "zones": [
     {
-      "name": "Nouvelle Médina",
-      "gridVotes": 2,
-      "lightVotes": 0,
-      "lastUpdate": "28 min",
+      "name": "Dar Fadhal",
+      "gridVotes": 11,
+      "lightVotes": 5,
+      "lastUpdate": "1 min",
       "status": "power-off",
       "statusLabel": "Coupé",
       "rawClasses": "zone s-off"
+    },
+    {
+      "name": "La Soukra",
+      "gridVotes": 2,
+      "lightVotes": 0,
+      "lastUpdate": "22 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Sidi Fraj",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "14 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Soukra Park",
+      "gridVotes": 3,
+      "lightVotes": 0,
+      "lastUpdate": "25 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Mornag",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "36 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
     }
   ]
 }
