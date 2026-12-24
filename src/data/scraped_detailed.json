@@ -1,15 +1,5 @@
 {
-  "scraped_at": "2026-12-24T02:40:12.761Z",
-  "total_detailed_zones": 1,
-  "zones": [
-    {
-      "name": "Boumhel",
-      "gridVotes": 1,
-      "lightVotes": 0,
-      "lastUpdate": "29 min",
-      "status": "power-off",
-      "statusLabel": "Coupé",
-      "rawClasses": "zone s-off"
-    }
-  ]
+  "scraped_at": "2026-12-24T09:24:16.975Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }
