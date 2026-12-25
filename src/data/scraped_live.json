@@ -1,24 +1,7 @@
 {
-  "scraped_at": "2026-12-24T21:36:17.740Z",
+  "scraped_at": "2026-12-25T01:46:32.174Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 2,
-  "zones": [
-    {
-      "slug": "ben-arous",
-      "name": "Ben arous",
-      "gov": "Ben arous",
-      "on_count": 2,
-      "off_count": 1,
-      "last_report": "2026-12-24T21:36:17.740Z"
-    },
-    {
-      "slug": "ariana",
-      "name": "Ariana",
-      "gov": "Ariana",
-      "on_count": 1,
-      "off_count": 0,
-      "last_report": "2026-12-24T21:36:17.740Z"
-    }
-  ]
+  "total_zones": 0,
+  "zones": []
 }
