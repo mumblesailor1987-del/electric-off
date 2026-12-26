@@ -1,16 +1,16 @@
 {
-  "scraped_at": "2026-12-25T20:55:08.247Z",
+  "scraped_at": "2026-12-26T00:54:25.344Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
   "total_zones": 1,
   "zones": [
     {
-      "slug": "tunis",
-      "name": "Tunis",
-      "gov": "Tunis",
+      "slug": "médenine",
+      "name": "Médenine",
+      "gov": "Médenine",
       "on_count": 0,
       "off_count": 1,
-      "last_report": "2026-12-25T20:55:08.247Z"
+      "last_report": "2026-12-26T00:54:25.344Z"
     }
   ]
 }
