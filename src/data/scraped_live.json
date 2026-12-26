@@ -1,24 +1,7 @@
 {
-  "scraped_at": "2026-12-26T18:45:23.203Z",
+  "scraped_at": "2026-12-26T22:29:08.163Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 2,
-  "zones": [
-    {
-      "slug": "tunis",
-      "name": "Tunis",
-      "gov": "Tunis",
-      "on_count": 0,
-      "off_count": 2,
-      "last_report": "2026-12-26T18:45:23.203Z"
-    },
-    {
-      "slug": "ben-arous",
-      "name": "Ben arous",
-      "gov": "Ben arous",
-      "on_count": 0,
-      "off_count": 1,
-      "last_report": "2026-12-26T18:45:23.203Z"
-    }
-  ]
+  "total_zones": 0,
+  "zones": []
 }
