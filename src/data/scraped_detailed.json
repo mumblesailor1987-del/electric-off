@@ -1,5 +1,15 @@
 {
-  "scraped_at": "2026-12-27T07:52:08.759Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-27T14:57:07.307Z",
+  "total_detailed_zones": 1,
+  "zones": [
+    {
+      "name": "Metline",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "27 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    }
+  ]
 }
