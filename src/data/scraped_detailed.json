@@ -1,5 +1,24 @@
 {
-  "scraped_at": "2026-12-28T02:51:34.213Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-28T10:31:13.651Z",
+  "total_detailed_zones": 2,
+  "zones": [
+    {
+      "name": "Sidi Daoud (La Marsa)",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "32 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Borj Louzir",
+      "gridVotes": 2,
+      "lightVotes": 0,
+      "lastUpdate": "16 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    }
+  ]
 }
