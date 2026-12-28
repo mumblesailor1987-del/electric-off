@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-28T10:31:13.650Z",
+  "scraped_at": "2026-12-28T21:05:13.286Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 2,
+  "total_zones": 1,
   "zones": [
     {
       "slug": "manouba",
@@ -10,15 +10,7 @@
       "gov": "Manouba",
       "on_count": 1,
       "off_count": 0,
-      "last_report": "2026-12-28T10:31:13.650Z"
-    },
-    {
-      "slug": "ben-arous",
-      "name": "Ben arous",
-      "gov": "Ben arous",
-      "on_count": 2,
-      "off_count": 0,
-      "last_report": "2026-12-28T10:31:13.650Z"
+      "last_report": "2026-12-28T21:05:13.286Z"
     }
   ]
 }
