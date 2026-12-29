@@ -1,5 +1,51 @@
 {
-  "scraped_at": "2026-12-29T03:38:16.623Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-29T11:40:02.482Z",
+  "total_detailed_zones": 5,
+  "zones": [
+    {
+      "name": "Bir El Bey",
+      "gridVotes": 2,
+      "lightVotes": 0,
+      "lastUpdate": "19 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Bizerte Ville",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "32s",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Metline",
+      "gridVotes": 2,
+      "lightVotes": 1,
+      "lastUpdate": "11 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    },
+    {
+      "name": "Gafsa Ville",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "10 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Bou Argoub",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "41 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    }
+  ]
 }
