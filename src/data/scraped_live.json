@@ -1,40 +1,16 @@
 {
-  "scraped_at": "2026-12-29T11:40:02.482Z",
+  "scraped_at": "2026-12-29T19:09:57.841Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 4,
+  "total_zones": 1,
   "zones": [
     {
-      "slug": "ben-arous",
-      "name": "Ben arous",
-      "gov": "Ben arous",
-      "on_count": 2,
-      "off_count": 0,
-      "last_report": "2026-12-29T11:40:02.482Z"
-    },
-    {
-      "slug": "bizerte",
-      "name": "Bizerte",
-      "gov": "Bizerte",
-      "on_count": 3,
-      "off_count": 1,
-      "last_report": "2026-12-29T11:40:02.482Z"
-    },
-    {
-      "slug": "gafsa",
-      "name": "Gafsa",
-      "gov": "Gafsa",
+      "slug": "le-kef",
+      "name": "Le kef",
+      "gov": "Le kef",
       "on_count": 1,
       "off_count": 0,
-      "last_report": "2026-12-29T11:40:02.482Z"
-    },
-    {
-      "slug": "nabeul",
-      "name": "Nabeul",
-      "gov": "Nabeul",
-      "on_count": 1,
-      "off_count": 0,
-      "last_report": "2026-12-29T11:40:02.482Z"
+      "last_report": "2026-12-29T19:09:57.841Z"
     }
   ]
 }
