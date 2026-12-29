@@ -1,15 +1,5 @@
 {
-  "scraped_at": "2026-12-28T21:05:13.286Z",
-  "total_detailed_zones": 1,
-  "zones": [
-    {
-      "name": "Jbel Lahmar",
-      "gridVotes": 1,
-      "lightVotes": 0,
-      "lastUpdate": "9 min",
-      "status": "power-off",
-      "statusLabel": "Coupé",
-      "rawClasses": "zone s-off"
-    }
-  ]
+  "scraped_at": "2026-12-29T03:38:16.623Z",
+  "total_detailed_zones": 0,
+  "zones": []
 }

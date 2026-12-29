@@ -1,16 +1,7 @@
 {
-  "scraped_at": "2026-12-28T21:05:13.286Z",
+  "scraped_at": "2026-12-29T03:38:16.622Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 1,
-  "zones": [
-    {
-      "slug": "manouba",
-      "name": "Manouba",
-      "gov": "Manouba",
-      "on_count": 1,
-      "off_count": 0,
-      "last_report": "2026-12-28T21:05:13.286Z"
-    }
-  ]
+  "total_zones": 0,
+  "zones": []
 }
