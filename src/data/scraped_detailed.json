@@ -1,5 +1,24 @@
 {
-  "scraped_at": "2026-12-30T07:14:36.044Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-30T15:16:12.988Z",
+  "total_detailed_zones": 2,
+  "zones": [
+    {
+      "name": "Chotrana 3",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "39 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    },
+    {
+      "name": "Mornag",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "39 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
+    }
+  ]
 }
