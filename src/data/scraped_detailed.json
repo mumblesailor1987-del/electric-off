@@ -1,12 +1,39 @@
 {
-  "scraped_at": "2026-12-29T19:09:57.841Z",
-  "total_detailed_zones": 1,
+  "scraped_at": "2026-12-30T00:36:39.534Z",
+  "total_detailed_zones": 4,
   "zones": [
     {
-      "name": "Jerissa",
+      "name": "Borj Baccouche",
       "gridVotes": 1,
       "lightVotes": 0,
-      "lastUpdate": "16 min",
+      "lastUpdate": "44 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Mahdia Ville",
+      "gridVotes": 2,
+      "lightVotes": 0,
+      "lastUpdate": "27 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Rejiche",
+      "gridVotes": 2,
+      "lightVotes": 0,
+      "lastUpdate": "26 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Salakta",
+      "gridVotes": 1,
+      "lightVotes": 0,
+      "lastUpdate": "28 min",
       "status": "power-off",
       "statusLabel": "Coupé",
       "rawClasses": "zone s-off"
