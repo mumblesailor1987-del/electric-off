@@ -1,32 +1,7 @@
 {
-  "scraped_at": "2026-12-30T21:28:45.660Z",
+  "scraped_at": "2026-12-31T01:52:37.732Z",
   "engine": "Playwright Chromium (famma-dhaw.com)",
   "status": "success",
-  "total_zones": 3,
-  "zones": [
-    {
-      "slug": "tunis",
-      "name": "Tunis",
-      "gov": "Tunis",
-      "on_count": 1,
-      "off_count": 4,
-      "last_report": "2026-12-30T21:28:45.659Z"
-    },
-    {
-      "slug": "manouba",
-      "name": "Manouba",
-      "gov": "Manouba",
-      "on_count": 1,
-      "off_count": 0,
-      "last_report": "2026-12-30T21:28:45.660Z"
-    },
-    {
-      "slug": "ariana",
-      "name": "Ariana",
-      "gov": "Ariana",
-      "on_count": 0,
-      "off_count": 1,
-      "last_report": "2026-12-30T21:28:45.660Z"
-    }
-  ]
+  "total_zones": 0,
+  "zones": []
 }
