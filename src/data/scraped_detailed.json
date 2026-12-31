@@ -1,5 +1,24 @@
 {
-  "scraped_at": "2026-12-31T01:52:37.732Z",
-  "total_detailed_zones": 0,
-  "zones": []
+  "scraped_at": "2026-12-31T16:49:27.281Z",
+  "total_detailed_zones": 2,
+  "zones": [
+    {
+      "name": "Borj Louzir",
+      "gridVotes": 3,
+      "lightVotes": 0,
+      "lastUpdate": "2 min",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    },
+    {
+      "name": "Cité Ennozha",
+      "gridVotes": 5,
+      "lightVotes": 0,
+      "lastUpdate": "37s",
+      "status": "power-off",
+      "statusLabel": "Coupé",
+      "rawClasses": "zone s-off"
+    }
+  ]
 }
