@@ -1,24 +1,24 @@
 {
-  "scraped_at": "2026-12-31T16:49:27.281Z",
+  "scraped_at": "2026-12-31T22:20:37.145Z",
   "total_detailed_zones": 2,
   "zones": [
     {
-      "name": "Borj Louzir",
-      "gridVotes": 3,
-      "lightVotes": 0,
-      "lastUpdate": "2 min",
-      "status": "power-off",
-      "statusLabel": "Coupé",
-      "rawClasses": "zone s-off"
+      "name": "El Mhamdia / Fouchana",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "5 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
     },
     {
-      "name": "Cité Ennozha",
-      "gridVotes": 5,
-      "lightVotes": 0,
-      "lastUpdate": "37s",
-      "status": "power-off",
-      "statusLabel": "Coupé",
-      "rawClasses": "zone s-off"
+      "name": "Hammamet Nord",
+      "gridVotes": 0,
+      "lightVotes": 1,
+      "lastUpdate": "39 min",
+      "status": "power-on",
+      "statusLabel": "Ça marche",
+      "rawClasses": "zone s-on"
     }
   ]
 }
